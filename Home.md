@@ -1,1 +1,2 @@
-Welcome to the dbot-fun wiki!
+# 自分用メモ
+自分用にメモしておきます。
